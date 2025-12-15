@@ -213,7 +213,7 @@ We benchmark CompactifAI.Client against the official [OpenAI .NET SDK](https://w
 - **Runtime**: .NET 10.0, Arm64 RyuJIT AdvSIMD
 - **Hardware**: Apple M3 Pro, 12 cores
 - **Tool**: [BenchmarkDotNet](https://benchmarkdotnet.org/) v0.14.0
-- **Version**: CompactifAI.Client v1.1.0
+- **Version**: CompactifAI.Client v10.0.0
 
 ### Results Summary
 
@@ -282,10 +282,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  Made with ❤️ by the CompactifAI community
-</p>
-
-<p align="center">
   <a href="https://compactif.ai">Website</a> •
-  <a href="https://docs.compactif.ai">Documentation</a> •
+  <a href="https://docs.compactif.ai">Documentation</a>
 </p>

@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CompactifAI.Client" Version="1.0.2" />
+    <PackageReference Include="CompactifAI.Client" Version="10.0.0" />
   </ItemGroup>
 
 </Project>
